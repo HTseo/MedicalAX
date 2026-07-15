@@ -30,8 +30,13 @@ MODEL_METADATA_PATH = os.path.join(MODELS_DIR, "model_metadata.json")
 TRAIN_CONFIGS_DIR = os.path.join(DATA_DIR, "train_configs")
 os.makedirs(TRAIN_CONFIGS_DIR, exist_ok=True)
 
-PYTHON_EXECUTABLE = os.environ.get("PYTHON_EXECUTABLE") or os.path.join(
-    os.path.dirname(BASE_DIR), ".venv", "Scripts", "python.exe"
+# 로컬 개발 시엔 프로젝트 venv 경로를, 그 외(예: Render 같은 배포 환경)에서는
+# 현재 이 프로세스를 실행 중인 인터프리터(sys.executable)를 그대로 재사용한다.
+# 하드코딩된 로컬 윈도우 venv 경로는 리눅스 배포 환경에서 존재하지 않아 subprocess
+# 실행이 전부 실패하므로, PYTHON_EXECUTABLE 미지정 시 sys.executable을 기본값으로 쓴다.
+_local_venv_python = os.path.join(os.path.dirname(BASE_DIR), ".venv", "Scripts", "python.exe")
+PYTHON_EXECUTABLE = os.environ.get("PYTHON_EXECUTABLE") or (
+    _local_venv_python if os.path.exists(_local_venv_python) else sys.executable
 )
 
 GROQ_API_KEY_DEFAULT = os.environ.get("GROQ_API_KEY", "")

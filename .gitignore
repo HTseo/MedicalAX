@@ -1,6 +1,6 @@
-# 원본/가공 데이터 (용량 큼 + 참여자 음성 데이터) — 제외
-data/
-covid_audio.db
+# 원본 참여자 음성 데이터만 제외 (654MB). 가공된 특징(features.csv)/학습분할/DB는 배포를
+# 위해 포함한다 (data/features, data/train, data/test, data/train_configs, covid_audio.db).
+data/raw/
 20200413/
 20200413.csv
 

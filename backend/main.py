@@ -10,7 +10,9 @@ app = FastAPI(title="COVID-19 Audio ML API")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[config.FRONTEND_ORIGIN],
-    allow_origin_regex=r"http://localhost:\d+",
+    # 로컬 개발(localhost:포트)과 Vercel 배포(프로덕션 도메인 + 브랜치/PR마다 생기는
+    # 미리보기 서브도메인 *.vercel.app)를 모두 허용한다.
+    allow_origin_regex=r"http://localhost:\d+|https://.*\.vercel\.app",
     allow_methods=["*"],
     allow_headers=["*"],
 )

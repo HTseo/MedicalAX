@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: medical-ax-backend
+    runtime: python
+    plan: free
+    buildCommand: "pip install -r backend/requirements-backend.txt"
+    startCommand: "uvicorn main:app --host 0.0.0.0 --port $PORT --app-dir backend"
+    envVars:
+      - key: FRONTEND_ORIGIN
+        value: "http://localhost:3000"  # Vercel 배포 후 실제 프론트엔드 URL로 변경하세요
+      - key: GROQ_API_KEY
+        sync: false  # Render 대시보드에서 직접 입력 (선택사항, 없으면 프론트에서 매 요청마다 키 입력)
