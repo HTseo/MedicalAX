@@ -1,0 +1,282 @@
+{
+  "Random Forest": {
+    "accuracy": 0.875,
+    "f1_weighted": 0.8167,
+    "f1_macro": 0.3111,
+    "cv_f1_mean": 0.8053,
+    "cv_f1_std": 0.0584,
+    "classification_report": {
+      "healthy": {
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1-score": 0.9333333333333333,
+        "support": 14.0
+      },
+      "no_resp_illness_exposed": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "resp_illness_not_identified": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "accuracy": 0.875,
+      "macro avg": {
+        "precision": 0.2916666666666667,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3111111111111111,
+        "support": 16.0
+      },
+      "weighted avg": {
+        "precision": 0.765625,
+        "recall": 0.875,
+        "f1-score": 0.8166666666666667,
+        "support": 16.0
+      }
+    }
+  },
+  "XGBoost": {
+    "accuracy": 0.875,
+    "f1_weighted": 0.8167,
+    "f1_macro": 0.3111,
+    "cv_f1_mean": 0.8125,
+    "cv_f1_std": 0.0541,
+    "classification_report": {
+      "healthy": {
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1-score": 0.9333333333333333,
+        "support": 14.0
+      },
+      "no_resp_illness_exposed": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "resp_illness_not_identified": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "accuracy": 0.875,
+      "macro avg": {
+        "precision": 0.2916666666666667,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3111111111111111,
+        "support": 16.0
+      },
+      "weighted avg": {
+        "precision": 0.765625,
+        "recall": 0.875,
+        "f1-score": 0.8166666666666667,
+        "support": 16.0
+      }
+    }
+  },
+  "LightGBM": {
+    "accuracy": 0.875,
+    "f1_weighted": 0.8167,
+    "f1_macro": 0.3111,
+    "cv_f1_mean": 0.8053,
+    "cv_f1_std": 0.0584,
+    "classification_report": {
+      "healthy": {
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1-score": 0.9333333333333333,
+        "support": 14.0
+      },
+      "no_resp_illness_exposed": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "resp_illness_not_identified": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "accuracy": 0.875,
+      "macro avg": {
+        "precision": 0.2916666666666667,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3111111111111111,
+        "support": 16.0
+      },
+      "weighted avg": {
+        "precision": 0.765625,
+        "recall": 0.875,
+        "f1-score": 0.8166666666666667,
+        "support": 16.0
+      }
+    }
+  },
+  "SVM": {
+    "accuracy": 0.875,
+    "f1_weighted": 0.8167,
+    "f1_macro": 0.3111,
+    "cv_f1_mean": 0.8053,
+    "cv_f1_std": 0.0584,
+    "classification_report": {
+      "healthy": {
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1-score": 0.9333333333333333,
+        "support": 14.0
+      },
+      "no_resp_illness_exposed": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "resp_illness_not_identified": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "accuracy": 0.875,
+      "macro avg": {
+        "precision": 0.2916666666666667,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3111111111111111,
+        "support": 16.0
+      },
+      "weighted avg": {
+        "precision": 0.765625,
+        "recall": 0.875,
+        "f1-score": 0.8166666666666667,
+        "support": 16.0
+      }
+    }
+  },
+  "Logistic Regression": {
+    "accuracy": 0.875,
+    "f1_weighted": 0.8167,
+    "f1_macro": 0.3111,
+    "cv_f1_mean": 0.8053,
+    "cv_f1_std": 0.0584,
+    "classification_report": {
+      "healthy": {
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1-score": 0.9333333333333333,
+        "support": 14.0
+      },
+      "no_resp_illness_exposed": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "resp_illness_not_identified": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "accuracy": 0.875,
+      "macro avg": {
+        "precision": 0.2916666666666667,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3111111111111111,
+        "support": 16.0
+      },
+      "weighted avg": {
+        "precision": 0.765625,
+        "recall": 0.875,
+        "f1-score": 0.8166666666666667,
+        "support": 16.0
+      }
+    }
+  },
+  "보팅 앙상블 1": {
+    "accuracy": 0.875,
+    "f1_weighted": 0.8167,
+    "f1_macro": 0.3111,
+    "cv_f1_mean": null,
+    "cv_f1_std": null,
+    "classification_report": {
+      "healthy": {
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1-score": 0.9333333333333333,
+        "support": 14.0
+      },
+      "no_resp_illness_exposed": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "resp_illness_not_identified": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "accuracy": 0.875,
+      "macro avg": {
+        "precision": 0.2916666666666667,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3111111111111111,
+        "support": 16.0
+      },
+      "weighted avg": {
+        "precision": 0.765625,
+        "recall": 0.875,
+        "f1-score": 0.8166666666666667,
+        "support": 16.0
+      }
+    }
+  },
+  "Stacking Ensemble A": {
+    "accuracy": 0.875,
+    "f1_weighted": 0.8167,
+    "f1_macro": 0.3111,
+    "cv_f1_mean": null,
+    "cv_f1_std": null,
+    "classification_report": {
+      "healthy": {
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1-score": 0.9333333333333333,
+        "support": 14.0
+      },
+      "no_resp_illness_exposed": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "resp_illness_not_identified": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "accuracy": 0.875,
+      "macro avg": {
+        "precision": 0.2916666666666667,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3111111111111111,
+        "support": 16.0
+      },
+      "weighted avg": {
+        "precision": 0.765625,
+        "recall": 0.875,
+        "f1-score": 0.8166666666666667,
+        "support": 16.0
+      }
+    }
+  }
+}

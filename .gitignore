@@ -1,0 +1,26 @@
+# 원본/가공 데이터 (용량 큼 + 참여자 음성 데이터) — 제외
+data/
+covid_audio.db
+20200413/
+20200413.csv
+
+# Python
+__pycache__/
+__pycache__.zip
+*.pyc
+*.pyo
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# 환경변수 / 비밀값
+backend/.env
+.env
+.env.local
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db

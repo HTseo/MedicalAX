@@ -1,0 +1,61 @@
+{
+  "target_column": "covid_status",
+  "class_labels": [
+    "healthy",
+    "no_resp_illness_exposed",
+    "resp_illness_not_identified"
+  ],
+  "feature_groups_selected": [
+    "breathing_deep",
+    "breathing_shallow",
+    "cough_heavy",
+    "cough_shallow",
+    "counting_fast",
+    "counting_normal",
+    "vowel_a",
+    "vowel_e",
+    "vowel_o",
+    "age",
+    "gender",
+    "diabetes",
+    "asthma",
+    "smoker",
+    "ht",
+    "fever"
+  ],
+  "scaler_type": "standard",
+  "test_size": 0.2,
+  "algorithms_trained": [
+    "random_forest",
+    "xgboost",
+    "lightgbm",
+    "svm",
+    "logistic_regression"
+  ],
+  "trained_at": "2026-07-15T16:52:36.997352",
+  "row_counts": {},
+  "stratified_split": true,
+  "final_model": "Stacking Ensemble A",
+  "ensembles": [
+    {
+      "name": "보팅 앙상블 1",
+      "file": "보팅_앙상블_1.pkl",
+      "method": "voting",
+      "base_models": [
+        "Random Forest",
+        "XGBoost",
+        "LightGBM"
+      ]
+    },
+    {
+      "name": "Stacking Ensemble A",
+      "file": "stacking_ensemble_a.pkl",
+      "method": "stacking",
+      "base_models": [
+        "Random Forest",
+        "SVM",
+        "Logistic Regression"
+      ]
+    }
+  ]
+}
